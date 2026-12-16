@@ -541,19 +541,24 @@
       min-width: 0
     }
 
-    .contact h2 {
+    .contact-head {
+      margin-bottom: 28px
+    }
+
+    .contact-head h2 {
       font-size: clamp(28px, 4vw, 44px);
       font-weight: 700
     }
 
-    .contact .lede {
+    .contact-head .lede {
       font-size: 17px
     }
 
     .info {
+      margin: 0;
       background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 14px;
+      border-radius: 16px;
       padding: 8px 24px
     }
 
@@ -1307,7 +1312,7 @@
     }
 
     .qform {
-      margin-top: 28px;
+      margin-top: 0;
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 16px;
@@ -1754,12 +1759,14 @@
     </section>
 
     <section id="contact">
-      <div class="wrap contact">
-        <div>
+      <div class="wrap">
+        <div class="contact-head">
           <p class="eyebrow">Contact</p>
           <h2>PoC와 데모,<br>편하게 문의하세요</h2>
           <p class="lede">레거시 IVR·CTI 교체, Cisco/Avaya 마이그레이션, 사내망 음성 AI를 검토 중이라면 연락 주세요. 교환기 종류와 버전, 상담석 수, 원하는 기능을 함께
             적어 주시면 검토에 도움이 됩니다.</p>
+        </div>
+        <div class="contact">
           <form class="qform" id="qform" action="https://api.web3forms.com/submit" method="POST" novalidate>
             <input type="hidden" name="access_key" value="c983cda9-85c8-4b3d-a7f8-de3d40a91917">
             <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
@@ -1799,8 +1806,7 @@
             <button class="btn primary" type="submit">문의 보내기</button>
             <p class="qstat" id="qstat" role="status" aria-live="polite"></p>
           </form>
-        </div>
-        <dl class="info">
+          <dl class="info">
           <div>
             <dt>회사</dt>
             <dd>주식회사 폴리글랏소프톨로지</dd>
@@ -1825,7 +1831,8 @@
             <dt>주소</dt>
             <dd>서울특별시 강남구 영동대로 602, 6층 티160호</dd>
           </div>
-        </dl>
+          </dl>
+        </div>
       </div>
     </section>
   </main>
