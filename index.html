@@ -1632,16 +1632,15 @@
             <li><b>소스 수준 장애 대응</b><span>교환기마다 다른 비표준 SIP 신호, 끊긴 통화가 채널을 붙잡는 좀비 호까지 — 자체 코어에서 직접 분석·수정합니다.</span></li>
             <li><b>표준 그대로, 가볍게</b><span>SIP(RFC 3261), SDP, RTP/SRTP, WebRTC와 DTMF 3종(In-band · RFC 2833 · SIP INFO)을 자체
                 엔진 하나로 처리합니다.</span></li>
-            <li><b>통신에 강한 AI 콜봇 (개발 중)</b><span>통신 엔진과 AI를 바로 잇고, 고객이 말하면 멈추는 기능과 상담원에게 대화 요약을 넘기는 기능을 목표로 개발하고
-                있습니다.</span></li>
+            <li><b>통신에 강한 AI 콜봇 (개발 중)</b><span>자체 통신 엔진과 On-Premise AI를 바로 연결해, 외부 유출 없이 고객 발화에 즉각 반응하고 문맥을 이해하며 응대하도록 개발하고 있습니다.</span></li>
           </ul>
           <div class="stack" aria-label="구성요소와 개발 주체">
             <div class="own"><span>PolySIP Engine — SIP/RTP/WebRTC</span><span class="tag">자체 개발</span></div>
             <div class="own"><span>Simcat — HTTP/WebSocket 웹 코어</span><span class="tag">자체 개발</span></div>
             <div class="own"><span>IVR · Studio · CTI · Stats</span><span class="tag">자체 개발</span></div>
-            <div class="own"><span>AI CallBot 파이프라인 · GPU 연동</span><span class="tag">자체 개발</span></div>
-            <div class="ext"><span>교환기 연동 규격 (JTAPI · TSAPI)</span><span class="tag">제조사 공식</span></div>
-            <div class="ext"><span>음성 모델 · 스크립트 런타임</span><span class="tag">공개 모델 활용</span></div>
+            <div class="own"><span>AI Callbot 파이프라인 · GPU 연동</span><span class="tag">자체 개발</span></div>
+            <div class="ext"><span>교환기 연동 (Cisco, Avaya, PolyFlow-CTI)</span><span class="tag">연동 지원</span></div>
+            <div class="ext"><span>음성 AI 모델 (STT · TTS · LLM)</span><span class="tag">공개 모델 활용</span></div>
           </div>
         </div>
       </div>
@@ -1675,7 +1674,7 @@
             <h3>음성 AI</h3>
             <ul>
               <li><b>STT / TTS</b>사내망 음성인식과 한국어 음성합성</li>
-              <li><b>PolyFlow-CallBot</b><i>개발 중</i> 상담원 연결 시 대화 요약 전달 목표</li>
+              <li><b>PolyFlow-Callbot</b><i>개발 중</i> 문맥을 이해하는 On-Premise AI 음성 응대</li>
             </ul>
           </div>
         </div>
